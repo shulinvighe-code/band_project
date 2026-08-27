@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+
+<html>
+
+
+    <head>
+        <title>Band Practice Tracker</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+
+    <body>
+        <div id="signup_login_homepage" class="page">
+            <h1>Band Practice Logger</h1>
+            <h2>Log your Band Practice Hours here!</h2>
+            <button id="sign_up_btn" onclick="showPage('signup_pt1')">Sign Up</button>
+            <button id="log_in_btn">Log In</button>
+        </div>
+
+        <div id="signup_pt1" class="page">
+            <h1>Sign Up</h1>
+            <input id="name" placeholder="name">
+            <input id="email" type="email" placeholder="Email">
+            <input id="password" type="password" placeholder="Password">
+            <button id="continue1">Continue</button>
+            <button id="goback1">Go Back</button>
+        </div>
+
+        <div id="instrument_selection" class="page">
+            <h1>Choose Your Instrument</h1>
+            <details>
+                <summary>Brass</summary>
+
+                <button data-instrument="Alto Horn">Alto Horn</button>
+                <button data-instrument="Baritone Horn">Baritone Horn</button>
+                <button data-instrument="Bass Trumpet">Bass Trumpet</button>
+                <button data-instrument="Bass Trombone">Bass Trombone</button>
+                <button data-instrument="Bugle">Bugle</button>
+                <button data-instrument="Cimbasso">Cimbasso</button>
+                <button data-instrument="Cornet">Cornet</button>
+                <button data-instrument="Euphonium">Euphonium</button>
+                <button data-instrument="Flugelhorn">Flugelhorn</button>
+                <button data-instrument="French Horn">French Horn</button>
+                <button data-instrument="Mellophone">Mellophone</button>
+                <button data-instrument="Piccolo Trumpet">Piccolo Trumpet</button>
+                <button data-instrument="Pocket Trumpet">Pocket Trumpet </button>
+                <button data-instrument="Sousaphone">Sousaphone</button>
+                <button data-instrument="Tenor Trombone">Tenor Trombone</button>
+                <button data-instrument="Trumpet">Trumpet</button>
+                <button data-instrument="Tuba">Tuba</button>
+                <button data-instrument="Valve Trombone">Valve Trombone</button>
+                <button data-instrument="Wagner Tuba">Wagner Tuba</button>
+            </details> 
+
+            <details>
+                <summary>Woodwinds</summary>
+
+                <button data-instrument="Piccolo">Piccolo</button>
+                <button data-instrument="Concert Flute">Concert Flute</button>
+                <button data-instrument="B♭ Clarinet">B♭ Clarinet</button>
+                <button data-instrument="Bass Clarinet">Bass Clarinet</button>
+                <button data-instrument="Soprano Sax">Soprano Sax</button>
+                <button data-instrument="Alto Sax">Alto Sax</button>
+                <button data-instrument="Tenor Sax">Tenor Sax</button>
+                <button data-instrument="Baritone Sax">Baritone Sax</button>
+                <button data-instrument="Oboe">Oboe</button>
+                <button data-instrument="English Horn">English Horn</button>
+                <button data-instrument="Bassoon">Bassoon</button>
+                <button data-instrument="Contrabassoon">Contrabassoon</button>
+                <button data-instrument="Recorder">Recorder</button>
+            </details>
+            <details>
+                <summary>Strings</summary>
+
+                <button data-instrument="Violin">Violin</button>
+                <button data-instrument="Viola">Viola</button>
+                <button data-instrument="Cello">Cello</button>
+                <button data-instrument="Double Bass">Double Bass</button>
+                <button data-instrument="Acoustic Guitar">Acoustic Guitar</button>
+                <button data-instrument="Classical Guitar">Classical Guitar</button>
+                <button data-instrument="Electric Guitar">Electric Guitar</button>
+                <button data-instrument="Bass Guitar">Bass Guitar</button>
+                <button data-instrument="Mandolin">Mandolin</button>
+                <button data-instrument="Banjo">Banjo</button>
+                <button data-instrument="Ukulele">Ukulele</button>
+            </details>
+
+            <details>
+                <summary>Keyboards</summary>
+
+                <button data-instrument="Grand Piano">Grand Piano</button>
+                <button data-instrument="Upright Piano">Upright Piano</button>
+                <button data-instrument="Accordian">Accordian</button>
+                <button data-instrument="Melodica">Melodica</button>
+                <button data-instrument="Digital Keyboard">Digital Keyboard</button>
+            </details>
+            
+            <details>
+                <summary>Percussion</summary>
+
+                <button data-instrument="All Percussion Instruments">All Percussion Instruments</button>
+                <button data-instrument="Snare Drum">Snare Drum</button>
+                <button data-instrument="Bass Drum">Bass Drum</button>
+                <button data-instrument="Tom-Toms">Tom-Toms</button>
+                <button data-instrument="Glockenspiel">Glockenspiel</button>
+                <button data-instrument="Xylophone">Xylophone</button>
+                <button data-instrument="Timpani">Timpani</button>
+                <button data-instrument="Crash Cymbal">Crash Cymbal</button>
+                <button data-instrument="Suspended Cymbal">Suspended Cymbal</button>
+                <button data-instrument="Triangle">Triangle</button>
+                
+            </details>
+        </div>
+
+        <script src="data.js"></script>
+        <script src="director.js"></script>
+        <script src="main.js"></script>
+        <script src="student.js"></script>
+    </body>
+
+
+</html>
